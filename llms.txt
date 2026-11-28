@@ -1,6 +1,6 @@
 # Worth My Fee
 
-> Worth My Fee audits whether each premium credit card's annual fee pays for itself, from the cardholder's own transactions: which credits were actually used, which ones the spending can reach, and whether to keep, downgrade or cancel each card. The public catalog covers 91 cards and 229 credits, each cited to issuer pages.
+> Worth My Fee audits whether each premium credit card's annual fee pays for itself, from the cardholder's own transactions: which credits were actually used, which ones the spending can reach, and whether to keep, downgrade or cancel each card. The public catalog covers 91 cards and 228 credits, each cited to issuer pages.
 
 ## Data
 - [Card credits that expire December 31, 2026](https://worthmyfee.com/credits/expiring-december-31/): every calendar-year credit on 39 annual-fee cards with the amount that resets December 31, and a picker for your own cards.
@@ -48,7 +48,7 @@
 - [American Express Delta SkyMiles Platinum](https://worthmyfee.com/cards/amex-delta-platinum/): $350 a year, 5 credits.
 - [American Express Delta SkyMiles Platinum Business](https://worthmyfee.com/cards/amex-delta-platinum-business/): $350 a year, 5 credits.
 - [Chase United Quest](https://worthmyfee.com/cards/chase-united-quest/): $350 a year, 9 credits.
-- [American Express Gold Card](https://worthmyfee.com/cards/amex-gold/): $325 a year, 5 credits.
+- [American Express Gold Card](https://worthmyfee.com/cards/amex-gold/): $325 a year, 4 credits.
 - [Chase Southwest Rapid Rewards Performance Business](https://worthmyfee.com/cards/southwest-rapid-rewards-performance-business/): $299 a year, 2 credits.
 - [American Express Marriott Bonvoy Bevy](https://worthmyfee.com/cards/amex-bonvoy-bevy/): $250 a year, 0 credits.
 - [Chase Marriott Bonvoy Bountiful](https://worthmyfee.com/cards/chase-bonvoy-bountiful/): $250 a year, 0 credits.
