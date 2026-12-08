@@ -126,7 +126,7 @@ Automatic: every push to main runs `.github/workflows/deploy.yml`.
 
 Runs share the concurrency group `deploy`, so two pushes never deploy at once.
 
-The image (`Dockerfile`, both stages `node:26.12.1-slim`): stage `site`
+The image (`Dockerfile`, both stages `node:26.14.0-slim`): stage `site`
 copies the context (trimmed by `.dockerignore`) to `/site` and drops
 `server/`; the final stage installs `server/`'s production dependencies,
 copies the server to `/app` and the site from stage `site`, and runs
