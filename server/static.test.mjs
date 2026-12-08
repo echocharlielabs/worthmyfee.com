@@ -125,7 +125,13 @@ describe('Dockerfile / .dockerignore', () => {
   });
   it('the Dockerfile drops server/ from the site stage and copies only server/ into the app', () => {
     const df = readFileSync(join(SITE, 'Dockerfile'), 'utf8');
-    assert.match(df, /^FROM node:26\.12\.1-slim AS site$/m);
+    // Both stages pin one exact node:<x.y.z>-slim (a Dependabot bump must move both; no floating tags).
+    const froms = [...df.matchAll(/^FROM (\S+)(?: AS (\S+))?$/gm)];
+    assert.equal(froms.length, 2, 'two stages');
+    assert.equal(froms[0][2], 'site', 'stage 1 is named site');
+    assert.equal(froms[1][2], undefined, 'stage 2 is the unnamed final stage');
+    for (const [, image] of froms) assert.match(image, /^node:\d+\.\d+\.\d+-slim$/, `${image} is not an exact node:x.y.z-slim pin`);
+    assert.equal(froms[0][1], froms[1][1], 'both stages pin the same node image');
     assert.match(df, /^COPY \. \/site$/m);
     assert.match(df, /^RUN rm -rf \/site\/server$/m);
     assert.match(df, /^COPY --from=site \/site \/site$/m);
