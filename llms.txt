@@ -1,9 +1,9 @@
 # Worth My Fee
 
-> Worth My Fee audits whether each premium credit card's annual fee pays for itself, from the cardholder's own transactions: which credits were actually used, which ones the spending can reach, and whether to keep, downgrade or cancel each card. The public catalog covers 91 cards and 228 credits, each cited to issuer pages.
+> Worth My Fee audits whether each premium credit card's annual fee pays for itself, from the cardholder's own transactions: which credits were actually used, which ones the spending can reach, and whether to keep, downgrade or cancel each card. The public catalog covers 92 cards and 238 credits, each cited to issuer pages.
 
 ## Data
-- [Card credits that expire December 31, 2026](https://worthmyfee.com/credits/expiring-december-31/): every calendar-year credit on 39 annual-fee cards with the amount that resets December 31, and a picker for your own cards.
+- [Card credits that expire December 31, 2026](https://worthmyfee.com/credits/expiring-december-31/): every calendar-year credit on 41 annual-fee cards with the amount that resets December 31, and a picker for your own cards.
 - [All cards](https://worthmyfee.com/cards/): annual fee, credits and break-even for every card in the catalog.
 - [Portal hotel credits](https://worthmyfee.com/credits/portal-hotel/): every card that has one.
 - [Global Entry, TSA PreCheck and CLEAR credits](https://worthmyfee.com/credits/trusted-traveler/): every card that has one.
@@ -28,7 +28,7 @@
 - [Chase Sapphire Reserve](https://worthmyfee.com/cards/chase-sapphire-reserve/): $795 a year, 10 credits.
 - [Chase J.P. Morgan Reserve](https://worthmyfee.com/cards/jp-morgan-reserve/): $795 a year, 10 credits.
 - [Chase Sapphire Reserve for Business](https://worthmyfee.com/cards/chase-sapphire-reserve-business/): $795 a year, 9 credits.
-- [Citi / AAdvantage Executive](https://worthmyfee.com/cards/citi-aadvantage-executive/): $695 a year, 6 credits.
+- [Citi / AAdvantage Executive](https://worthmyfee.com/cards/citi-aadvantage-executive/): $695 a year, 7 credits.
 - [Chase United Club](https://worthmyfee.com/cards/chase-united-club/): $695 a year, 7 credits.
 - [Robinhood Platinum Card](https://worthmyfee.com/cards/robinhood-platinum-card/): $695 a year, 11 credits.
 - [American Express Marriott Bonvoy Brilliant](https://worthmyfee.com/cards/amex-bonvoy-brilliant/): $650 a year, 3 credits.
@@ -47,26 +47,27 @@
 - [American Express Business Gold](https://worthmyfee.com/cards/amex-business-gold/): $375 a year, 4 credits.
 - [American Express Delta SkyMiles Platinum](https://worthmyfee.com/cards/amex-delta-platinum/): $350 a year, 5 credits.
 - [American Express Delta SkyMiles Platinum Business](https://worthmyfee.com/cards/amex-delta-platinum-business/): $350 a year, 5 credits.
+- [Chase IHG One Rewards Premier Select](https://worthmyfee.com/cards/chase-ihg-premier-select/): $350 a year, 5 credits.
 - [Chase United Quest](https://worthmyfee.com/cards/chase-united-quest/): $350 a year, 9 credits.
 - [American Express Gold Card](https://worthmyfee.com/cards/amex-gold/): $325 a year, 4 credits.
 - [Chase Southwest Rapid Rewards Performance Business](https://worthmyfee.com/cards/southwest-rapid-rewards-performance-business/): $299 a year, 2 credits.
 - [American Express Marriott Bonvoy Bevy](https://worthmyfee.com/cards/amex-bonvoy-bevy/): $250 a year, 0 credits.
 - [Chase Marriott Bonvoy Bountiful](https://worthmyfee.com/cards/chase-bonvoy-bountiful/): $250 a year, 0 credits.
 - [Chase Southwest Rapid Rewards Priority](https://worthmyfee.com/cards/southwest-rapid-rewards-priority/): $229 a year, 1 credit.
+- [Chase IHG One Rewards Business](https://worthmyfee.com/cards/chase-ihg-premier-business/): $200 a year, 4 credits.
 - [Chase World of Hyatt Business Credit Card](https://worthmyfee.com/cards/chase-world-of-hyatt-business/): $199 a year, 1 credit.
 - [Hilton Honors American Express Business Card](https://worthmyfee.com/cards/amex-hilton-business/): $195 a year, 1 credit.
 - [American Express Green Card](https://worthmyfee.com/cards/amex-green/): $150 a year, 1 credit.
 - [American Express Delta SkyMiles Gold](https://worthmyfee.com/cards/amex-delta-gold/): $150 a year, 2 credits.
 - [American Express Delta SkyMiles Gold Business](https://worthmyfee.com/cards/amex-delta-gold-business/): $150 a year, 2 credits.
 - [Hilton Honors American Express Surpass Card](https://worthmyfee.com/cards/amex-hilton-surpass/): $150 a year, 1 credit.
+- [Chase IHG One Rewards Premier](https://worthmyfee.com/cards/chase-ihg-premier/): $150 a year, 5 credits.
 - [Chase United Explorer](https://worthmyfee.com/cards/chase-united-explorer/): $150 a year, 7 credits.
 - [Capital One Spark Cash Plus](https://worthmyfee.com/cards/capital-one-spark-cash-plus/): $150 a year, 0 credits.
 - [Chase Southwest Rapid Rewards Premier](https://worthmyfee.com/cards/southwest-rapid-rewards-premier/): $149 a year, 1 credit.
 - [Chase Southwest Rapid Rewards Premier Business](https://worthmyfee.com/cards/southwest-rapid-rewards-premier-business/): $149 a year, 1 credit.
 - [Barclays Wyndham Rewards Earner Business Card](https://worthmyfee.com/cards/barclays-wyndham-earner-business/): $149 a year, 2 credits.
 - [American Express Marriott Bonvoy Business](https://worthmyfee.com/cards/amex-bonvoy-business/): $125 a year, 1 credit.
-- [Chase IHG One Rewards Premier Business](https://worthmyfee.com/cards/chase-ihg-premier-business/): $99 a year, 3 credits.
-- [Chase IHG One Rewards Premier](https://worthmyfee.com/cards/chase-ihg-premier/): $99 a year, 3 credits.
 - [Citi / AAdvantage Platinum Select](https://worthmyfee.com/cards/citi-aadvantage-platinum-select/): $99 a year, 0 credits.
 - [Chase Southwest Rapid Rewards Plus](https://worthmyfee.com/cards/southwest-rapid-rewards-plus/): $99 a year, 1 credit.
 - [Barclays JetBlue Plus Card](https://worthmyfee.com/cards/barclays-jetblue-plus/): $99 a year, 2 credits.
@@ -85,7 +86,7 @@
 - [American Express Blue Cash Preferred](https://worthmyfee.com/cards/amex-blue-cash-preferred/): $95 a year, 1 credit.
 - [Capital One Spark Cash](https://worthmyfee.com/cards/capital-one-spark-cash/): $95 a year, 0 credits.
 - [Capital One Venture Business](https://worthmyfee.com/cards/capital-one-venture-business/): $95 a year, 3 credits.
-- [Barclays Wyndham Rewards Earner Plus Card](https://worthmyfee.com/cards/barclays-wyndham-earner-plus/): $95 a year, 1 credit.
+- [Barclays Wyndham Rewards Earner Plus Card](https://worthmyfee.com/cards/barclays-wyndham-earner-plus/): $95 a year, 2 credits.
 - [Robinhood Gold Card](https://worthmyfee.com/cards/robinhood-gold-card/): $50 a year, 0 credits.
 
 ## About
