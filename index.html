@@ -238,7 +238,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
    "name": "Do I have to connect a bank to see anything?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. The sample audit is a real four-card portfolio with hotel status, scored end to end, and it needs no account. To audit your own cards you do connect them: the whole point is judging each credit against what you actually charged, not what you remember charging."
+    "text": "No. The sample audit is a real four-card portfolio with hotel status, scored end to end, and it needs no account. To audit your own cards you do connect them, because the audit scores each credit against your actual transactions."
    }
   },
   {
@@ -246,7 +246,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
    "name": "Which cards and banks do you cover?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "92 cards and 238 credits across Chase, American Express, Capital One, Citi, Bank of America, Barclays, Bilt, Wells Fargo, Robinhood and U.S. Bank, personal and business. Every credit cites the issuer's own page with an as-of date, and we re-check those pages against the catalog every week; every card and its credits are itemized on the cards pages, and the scoring constants are on the methodology page. You can connect any U.S. institution Plaid supports, which includes every issuer in the catalog. Hold a card we don't cover yet? Tell us from Settings → Support and we add it."
+    "text": "92 cards and 238 credits across Chase, American Express, Capital One, Citi, Bank of America, Barclays, Bilt, Wells Fargo, Robinhood, and U.S. Bank, personal and business. Every credit cites the issuer's own page with an as-of date, and we re-check those pages against the catalog every week; every card and its credits are itemized on the cards pages, and the scoring constants are on the methodology page. You can connect any U.S. institution Plaid supports, which includes every issuer in the catalog. Hold a card we don't cover yet? Tell us from Settings → Support and we add it."
    }
   },
   {
@@ -270,7 +270,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
    "name": "What is a “trap”?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "A credit that costs more to use than it returns. The classic: a hotel credit that only pays on prepaid bookings through the card's travel portal. The portal becomes the merchant of record, so Marriott, Hilton, Hyatt and IHG treat the stay as a third-party booking: elite benefits aren't honored, no points post, and the night doesn't count toward requalification. If you hold status, that $500 credit is worth less than zero. Each rule cites the program's own terms."
+    "text": "A credit that costs more to use than it returns, such as a hotel credit that only pays on prepaid bookings through the card's travel portal. The portal becomes the merchant of record, so Marriott, Hilton, Hyatt, and IHG treat the stay as a third-party booking. Elite benefits aren't honored, and the stay earns no points or qualifying nights. If you hold status, that $500 credit is worth less than zero. Each rule cites the program's own terms."
    }
   },
   {
@@ -278,7 +278,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
    "name": "How do you value points?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Conservatively, at what a normal cardholder reliably gets rather than what a maximizer can squeeze out: Chase, Amex, Citi and Capital One points at 1.5¢, airline miles at 1.2–1.4¢, hotel points at 0.5–0.7¢ (Hyatt at 1.7¢). Earning below a no-fee 2% cash-back card is worth nothing extra. Every constant is on the methodology page, so if you value points differently you can redo the math by hand."
+    "text": "Conservatively, at what a typical cardholder reliably gets: transferable points (Chase, Amex, Citi, and Capital One) at 1.5¢, airline miles at 1.2–1.4¢, and hotel points at 0.5–0.7¢ (Hyatt at 1.7¢). Earning below a no-fee 2% cash-back card is worth nothing extra. Every constant is on the methodology page, so if you value points differently you can redo the math by hand."
    }
   },
   {
@@ -302,7 +302,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
    "name": "Is this financial advice?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. It is an estimate built from your transactions and the issuers' published terms, and you decide what to do with it. We are not affiliated with any issuer, bank or loyalty program."
+    "text": "No. It is an estimate built from your transactions and the issuers' published terms, and you decide what to do with it. We are not affiliated with any issuer, bank, or loyalty program."
    }
   },
   {
@@ -310,7 +310,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
    "name": "What is free, and what costs money?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Free: connect your cards and see your portfolio's topline (fees, advertised, reachable) plus your lowest-scoring card in full. $49 a year: every card, every credit and trap with its fine print, downgrade targets scored on your year, unlimited re-runs and your next fee date per card. The first 500 people to link a bank get 90 days free, then $29 a year for as long as they stay subscribed."
+    "text": "Free: connect your cards and see your portfolio's topline (fees, advertised, reachable) plus your lowest-scoring card in full. $49 a year: every card, every credit and trap with its fine print, downgrade targets scored on your year, unlimited re-runs, and your next fee date per card. The first 500 people to link a bank get 90 days free, then $29 a year for as long as they stay subscribed."
    }
   },
   {
@@ -318,7 +318,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
    "name": "Why a subscription for a once-a-year decision?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Because the decision moves. Issuers change credits and fees mid-year, each card's fee posts on a date you have to act before, and a keep in March can be a cancel in November. The subscription buys re-runs, a reminder before each fee posts with what the last audit said, and re-scoring when terms change. It renews yearly at the price you paid, we email you before it does, and you can cancel any time from Settings. If you only want one look, the free tier gives you your worst card in full."
+    "text": "Because the decision moves. Issuers change credits and fees mid-year, so a card worth keeping in March can be a cancel by November. The subscription covers re-runs, re-scoring when terms change, and a reminder before each card's fee posts with what the last audit said. It renews yearly at the price you paid. We email you before it does, and you can cancel any time from Settings. If you only want one look, the free tier gives you your worst card in full."
    }
   },
   {
@@ -350,7 +350,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
    "name": "What can you see, and what can't you?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Read-only transactions from the cards you connect: dates, amounts, merchant names and categories. Never card numbers, never your bank password. Connections run through your bank's own sign-in, the connection token is encrypted with AES-256-GCM and never leaves our servers, and payment cards are entered on Stripe's pages, not ours."
+    "text": "Read-only transactions from the cards you connect: dates, amounts, merchant names, and categories. We never see your card numbers or your bank password. Connections run through your bank's own sign-in, and the connection token is encrypted with AES-256-GCM and stays on our servers. Payment cards are entered on Stripe's own pages."
    }
   },
   {
@@ -506,7 +506,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
       <div class="step">
         <span class="n">03</span>
         <h3>Get your audit</h3>
-        <p>Every credit scored against your real behavior: claim it, ignore it, or it's a trap. Then the bottom line per card: keep it, downgrade it, or cancel it before the fee posts.</p>
+        <p>Every credit is scored against what you actually charged, and the traps are flagged. Then each card gets a verdict: keep it, downgrade it, or cancel it before the fee posts.</p>
       </div>
     </div>
   </div>
@@ -542,7 +542,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
       <div class="step">
         <span class="n">FREE</span>
         <h3>The topline</h3>
-        <p>Connect your cards and see your whole portfolio's numbers — fees, advertised, reachable — plus your lowest-scoring card in full. Free connections are removed 30 days after linking; re-link any time.</p>
+        <p>Connect your cards to see your portfolio's fee and credit totals, plus your lowest-scoring card in full. Free connections are removed 30 days after linking; re-link any time.</p>
       </div>
       <div class="step">
         <span class="n">$49 / YEAR</span>
@@ -564,7 +564,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
     <div class="trap">
       <div class="prose">
         <p>Every card app can remind you to use a credit. None of them ask whether you <em>should</em>.</p>
-        <p>The classic: a $500 hotel credit that only works through the card's own travel portal. Book through the portal, and the hotel treats it as a third-party prepaid stay: your elite status isn't honored, your night doesn't count toward requalification, your points don't post. The credit pays you $500 and quietly takes back more.</p>
+        <p>Take a $500 hotel credit that only works through the card's own travel portal. Book through the portal, and the hotel treats it as a third-party prepaid stay. Your elite status isn't honored, and the stay earns no points or qualifying night. The credit pays you $500 and quietly takes back more.</p>
         <p>Worth My Fee models your loyalty programs alongside your card benefits, so every verdict is net of what a redemption would cost you elsewhere. <a href="/credits/portal-hotel/">Every card with a portal-only hotel credit</a>, and which ones honor status.</p>
       </div>
       <div class="trap-card">
@@ -580,7 +580,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
     <div class="assure">
       <div>
         <h3>We never see your bank password</h3>
-        <p>Connections run through Plaid using your bank's own sign-in (OAuth). We receive read-only transaction data, nothing more.</p>
+        <p>Connections run through Plaid using your bank's own sign-in (OAuth). We receive read-only transaction data.</p>
       </div>
       <div>
         <h3>Encrypted at rest</h3>
@@ -604,18 +604,18 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
 <section id="faq" class="faq">
   <div class="wrap">
     <h2>Before you connect a card</h2>
-    <p class="faq-intro">Short answers here; the long ones are the <a href="/methodology/">methodology</a>, the <a href="https://app.worthmyfee.com/known-issues">known limitations</a>, the <a href="terms.html">terms</a> and the <a href="privacy.html">privacy policy</a>. Anything else: <a href="mailto:hello@worthmyfee.com">hello@worthmyfee.com</a>.</p>
+    <p class="faq-intro">Short answers here; the long ones are the <a href="/methodology/">methodology</a>, the <a href="https://app.worthmyfee.com/known-issues">known limitations</a>, the <a href="terms.html">terms</a>, and the <a href="privacy.html">privacy policy</a>. Anything else: <a href="mailto:hello@worthmyfee.com">hello@worthmyfee.com</a>.</p>
     <div class="faq-groups">
       <div class="faq-col">
       <div class="faq-group">
         <h3>Getting started</h3>
         <details>
           <summary>Do I have to connect a bank to see anything?</summary>
-          <p>No. The <a href="https://app.worthmyfee.com/demo">sample audit</a> is a real four-card portfolio with hotel status, scored end to end, and it needs no account. To audit your own cards you do connect them: the whole point is judging each credit against what you actually charged, not what you remember charging.</p>
+          <p>No. The <a href="https://app.worthmyfee.com/demo">sample audit</a> is a real four-card portfolio with hotel status, scored end to end, and it needs no account. To audit your own cards you do connect them, because the audit scores each credit against your actual transactions.</p>
         </details>
         <details>
           <summary>Which cards and banks do you cover?</summary>
-          <p>92 cards and 238 credits across Chase, American Express, Capital One, Citi, Bank of America, Barclays, Bilt, Wells Fargo, Robinhood and U.S. Bank, personal and business. Every credit cites the issuer's own page with an as-of date, and we re-check those pages against the catalog every week; every card and its credits are itemized on the <a href="/cards/">cards pages</a>, and the scoring constants are on the <a href="/methodology/">methodology page</a>. You can connect any U.S. institution Plaid supports, which includes every issuer in the catalog. Hold a card we don't cover yet? Tell us from Settings → Support and we add it.</p>
+          <p>92 cards and 238 credits across Chase, American Express, Capital One, Citi, Bank of America, Barclays, Bilt, Wells Fargo, Robinhood, and U.S. Bank, personal and business. Every credit cites the issuer's own page with an as-of date, and we re-check those pages against the catalog every week; every card and its credits are itemized on the <a href="/cards/">cards pages</a>, and the scoring constants are on the <a href="/methodology/">methodology page</a>. You can connect any U.S. institution Plaid supports, which includes every issuer in the catalog. Hold a card we don't cover yet? Tell us from Settings → Support and we add it.</p>
         </details>
         <details>
           <summary>How much history do you need, and how long does it take?</summary>
@@ -630,11 +630,11 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
         </details>
         <details>
           <summary>What is a “trap”?</summary>
-          <p>A credit that costs more to use than it returns. The classic: a hotel credit that only pays on prepaid bookings through the card's travel portal. The portal becomes the merchant of record, so Marriott, Hilton, Hyatt and IHG treat the stay as a third-party booking: elite benefits aren't honored, no points post, and the night doesn't count toward requalification. If you hold status, that $500 credit is worth less than zero. Each rule cites the program's own terms.</p>
+          <p>A credit that costs more to use than it returns, such as a hotel credit that only pays on prepaid bookings through the card's travel portal. The portal becomes the merchant of record, so Marriott, Hilton, Hyatt, and IHG treat the stay as a third-party booking. Elite benefits aren't honored, and the stay earns no points or qualifying nights. If you hold status, that $500 credit is worth less than zero. Each rule cites the program's own terms.</p>
         </details>
         <details>
           <summary>How do you value points?</summary>
-          <p>Conservatively, at what a normal cardholder reliably gets rather than what a maximizer can squeeze out: Chase, Amex, Citi and Capital One points at 1.5¢, airline miles at 1.2–1.4¢, hotel points at 0.5–0.7¢ (Hyatt at 1.7¢). Earning below a no-fee 2% cash-back card is worth nothing extra. Every constant is on the <a href="/methodology/">methodology page</a>, so if you value points differently you can redo the math by hand.</p>
+          <p>Conservatively, at what a typical cardholder reliably gets: transferable points (Chase, Amex, Citi, and Capital One) at 1.5¢, airline miles at 1.2–1.4¢, and hotel points at 0.5–0.7¢ (Hyatt at 1.7¢). Earning below a no-fee 2% cash-back card is worth nothing extra. Every constant is on the <a href="/methodology/">methodology page</a>, so if you value points differently you can redo the math by hand.</p>
         </details>
         <details>
           <summary>Why does it say “downgrade” instead of “cancel”?</summary>
@@ -646,7 +646,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
         </details>
         <details>
           <summary>Is this financial advice?</summary>
-          <p>No. It is an estimate built from your transactions and the issuers' published terms, and you decide what to do with it. We are not affiliated with any issuer, bank or loyalty program.</p>
+          <p>No. It is an estimate built from your transactions and the issuers' published terms, and you decide what to do with it. We are not affiliated with any issuer, bank, or loyalty program.</p>
         </details>
       </div>
       </div>
@@ -655,11 +655,11 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
         <h3>Price</h3>
         <details>
           <summary>What is free, and what costs money?</summary>
-          <p>Free: connect your cards and see your portfolio's topline (fees, advertised, reachable) plus your lowest-scoring card in full. $49 a year: every card, every credit and trap with its fine print, downgrade targets scored on your year, unlimited re-runs and your next fee date per card. The first 500 people to link a bank get 90 days free, then $29 a year for as long as they stay subscribed.</p>
+          <p>Free: connect your cards and see your portfolio's topline (fees, advertised, reachable) plus your lowest-scoring card in full. $49 a year: every card, every credit and trap with its fine print, downgrade targets scored on your year, unlimited re-runs, and your next fee date per card. The first 500 people to link a bank get 90 days free, then $29 a year for as long as they stay subscribed.</p>
         </details>
         <details>
           <summary>Why a subscription for a once-a-year decision?</summary>
-          <p>Because the decision moves. Issuers change credits and fees mid-year, each card's fee posts on a date you have to act before, and a keep in March can be a cancel in November. The subscription buys re-runs, a reminder before each fee posts with what the last audit said, and re-scoring when terms change. It renews yearly at the price you paid, we email you before it does, and you can cancel any time from Settings. If you only want one look, the free tier gives you your worst card in full.</p>
+          <p>Because the decision moves. Issuers change credits and fees mid-year, so a card worth keeping in March can be a cancel by November. The subscription covers re-runs, re-scoring when terms change, and a reminder before each card's fee posts with what the last audit said. It renews yearly at the price you paid. We email you before it does, and you can cancel any time from Settings. If you only want one look, the free tier gives you your worst card in full.</p>
         </details>
         <details>
           <summary>How does the guarantee work?</summary>
@@ -678,7 +678,7 @@ posthog.init('phc_wx6Q7gUk2fT5TYMecVidhSYQJSNUhqmzP7y9TdGNcaKh', {
         <h3>Privacy and security</h3>
         <details>
           <summary>What can you see, and what can't you?</summary>
-          <p>Read-only transactions from the cards you connect: dates, amounts, merchant names and categories. Never card numbers, never your bank password. Connections run through your bank's own sign-in, the connection token is encrypted with AES-256-GCM and never leaves our servers, and payment cards are entered on Stripe's pages, not ours.</p>
+          <p>Read-only transactions from the cards you connect: dates, amounts, merchant names, and categories. We never see your card numbers or your bank password. Connections run through your bank's own sign-in, and the connection token is encrypted with AES-256-GCM and stays on our servers. Payment cards are entered on Stripe's own pages.</p>
         </details>
         <details>
           <summary>How do I delete my data?</summary>
